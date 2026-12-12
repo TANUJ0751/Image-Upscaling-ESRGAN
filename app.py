@@ -42,6 +42,7 @@ def upscale_image(uploaded_image, model, device):
 
 # Streamlit UI
 st.title("Image Upscaling with ESRGAN")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 st.write("Upload a low-resolution image, and the app will upscale it using ESRGAN.")
 
 uploaded_file = st.file_uploader("Choose an image file", type=["png", "jpg", "jpeg"])
