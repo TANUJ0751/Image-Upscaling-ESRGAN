@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#F3FCFC">
+<title id="title">ESRGAN Upscaling</title>
+<desc id="description">Compare fine detail at four times the size. · PyTorch · OpenCV · Streamlit</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#0E303B" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#0E303B"/><stop offset="1" stop-color="#124c4b"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<path d="M485 275l435 -251M485 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 275l435 -251M525 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 275l435 -251M565 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605 275l435 -251M605 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 275l435 -251M645 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 275l435 -251M685 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 275l435 -251M725 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 275l435 -251M765 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 275l435 -251M805 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 275l435 -251M845 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 275l435 -251M885 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925 275l435 -251M925 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M965 275l435 -251M965 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle opacity=".35" cx="775" cy="138" r="126" stroke="#7DE7CE" fill="none" stroke-width="1"/>
+<circle opacity=".55" cx="775" cy="138" r="112" stroke="#7DE7CE" fill="#0E303B" stroke-width="1"/>
+<circle cx="866" cy="226" r="4" stroke="#7DE7CE" fill="#7DE7CE" stroke-width="1"/>
+<circle cx="673" cy="212" r="4" stroke="#7DE7CE" fill="#7DE7CE" stroke-width="1"/>
+<circle cx="734" cy="19" r="4" stroke="#7DE7CE" fill="#7DE7CE" stroke-width="1"/>
+<path d="M40 45H68" stroke="#7DE7CE" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="52" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#7DE7CE" text-anchor="start">PIXEL SHIFT</text>
+<text x="40" y="139" font-family="Arial, sans-serif" font-size="57" font-weight="700" fill="#F3FCFC" text-anchor="start">ESRGAN Upscaling</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#DFECF1" text-anchor="start">Compare fine detail at four times the size.</text>
+<rect x="40" y="207" width="110.60000000000001" height="39" rx="18" fill="#7DE7CE" opacity="0.13"/>
+<text x="95.30000000000001" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#7DE7CE" text-anchor="middle">PyTorch</text>
+<rect x="160.60000000000002" y="207" width="98.80000000000001" height="39" rx="18" fill="#7DE7CE" opacity="0.13"/>
+<text x="210.00000000000003" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#7DE7CE" text-anchor="middle">OpenCV</text>
+<rect x="269.40000000000003" y="207" width="134.2" height="39" rx="18" fill="#7DE7CE" opacity="0.13"/>
+<text x="336.5" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#7DE7CE" text-anchor="middle">Streamlit</text>
+<g transform="translate(650 56) scale(0.99)">
+<g opacity=".17"><rect x="8" y="55" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="33" y="55" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="58" y="55" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="8" y="80" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="33" y="80" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="58" y="80" width="22" height="22" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="8" y="105" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="33" y="105" width="22" height="22" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="58" y="105" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="117" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="140" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="163" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="186" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="209" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="232" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="117" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="140" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="163" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="186" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="209" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="232" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="117" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="140" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="163" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="186" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="209" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="232" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="117" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="140" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="163" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="186" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="209" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="232" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="117" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="140" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="163" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="186" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="209" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="232" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="117" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="140" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="163" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="186" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="209" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="232" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<path d="M86 91H109L100 81M109 91L100 101" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g></g>
+<g transform="translate(646 49) scale(0.99)">
+<rect x="8" y="55" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="33" y="55" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="58" y="55" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="8" y="80" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="33" y="80" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="58" y="80" width="22" height="22" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="8" y="105" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="33" y="105" width="22" height="22" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="58" y="105" width="22" height="22" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="117" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="140" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="163" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="186" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="209" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="232" y="19" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="117" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="140" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="163" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="186" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="209" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="232" y="42" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="117" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="140" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="163" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="186" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="209" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="232" y="65" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="117" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="140" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="163" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="186" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="209" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="232" y="88" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="117" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="140" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="163" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="186" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="209" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="232" y="111" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="117" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="140" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<rect x="163" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="1"/>
+<rect x="186" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.24"/>
+<rect x="209" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.52"/>
+<rect x="232" y="134" width="20" height="20" rx="1" fill="#7DE7CE" opacity="0.77"/>
+<path d="M86 91H109L100 81M109 91L100 101" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
